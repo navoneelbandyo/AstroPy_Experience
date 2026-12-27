@@ -38,5 +38,6 @@ Covers flux extraction from astronomical images using circular apertures, sky-an
 
 Say hi!
 Navoneel Bandyo — IISER Bhopal
+ 
 <navoneel25@iiserb.ac.in>
 🔭🌠
