@@ -1,0 +1,42 @@
+Hi!👋 Welcome to my Astroinformatics Repo (Pretty simple for now)
+
+Im Navoneel a second year student on track for a Physics major and DSE minor at IISER Bhopal. This is a collection of python notebooks where i tinkered around with data and learned to build some pretty cool pipelines. I documented and wrote down what worked (some did not). Started in the winter of 2026, here is the current list of projects - 
+
+🪐TESS Exoplanet Search 
+Used 'lightkurve' and 'astroquery' to hunt for plantery transit candidates in TESS time series data.
+Sliced the data up and plotted a periodogram to find the time period, transit duration and more.
+Repeated it to find all 3 transit candidates. No comprehensive result to flag a 4th candidate. It is to note, I am callign them transit candidates and not exoplanets since I have not done enough to confirm these as *planets*
+
+✨Aperture Photometry
+Covers flux extraction from astronomical images using circular apertures, sky-annulus background estimation. Also calculated the best radius for the annulus for peak flux values.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Say hi!
+Navoneel Bandyo — IISER Bhopal
+<navoneel25@iiserb.ac.in>
+🔭🌠
