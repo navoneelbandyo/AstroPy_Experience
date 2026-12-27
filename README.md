@@ -14,8 +14,15 @@ Covers flux extraction from astronomical images using circular apertures, sky-an
 🪐**Physical Separation of a Binary System** <br>
 Calculated the physical separation between two stars in a double-star system using their angular separation and distance. 61 Cygni A & 61 Cygni B. Also found the proper velocity of Kapteyns Star.<br>
 
-✨**Proper Motion (Multiwavelength)** <br>
+🪐**Proper Motion (Multiwavelength)** <br>
 Tracked Barnard's Star across different epochs and wavelengths to visualize and measure how fast it moves across the sky. Found proper velocity and more.<br>
+
+✨**Star Catalog Baseline**
+*wip*<br>
+A basic star finder for the M67 cluster using a basic raw FIT cutout using ADU counts. Used Sigma Clipping to calculate sky noise and then applied boolean masks to pull out ~1k clean unsaturated stars. Further calculated number of large saturated cores using labels. No gaia cross checking donee yet and needs to be refined more.<br>
+
+**Using ML** <br>
+*wip*- *wip* - *wip*
 
 Say hi!<br>
 Navoneel Bandyo — IISER Bhopal<br>
