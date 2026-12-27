@@ -11,10 +11,10 @@ Repeated it to find all 3 transit candidates. No comprehensive result to flag a 
 ✨**Aperture Photometry**<br>
 Covers flux extraction from astronomical images using circular apertures, sky-annulus background estimation. Also calculated the best radius for the annulus for peak flux values.<br>
 
-**Physical Separation of a Binary System** <br>
+🪐**Physical Separation of a Binary System** <br>
 Calculated the physical separation between two stars in a double-star system using their angular separation and distance. 61 Cygni A & 61 Cygni B. Also found the proper velocity of Kapteyns Star.<br>
 
-**Proper Motion (Multiwavelength)** <br>
+✨**Proper Motion (Multiwavelength)** <br>
 Tracked Barnard's Star across different epochs and wavelengths to visualize and measure how fast it moves across the sky. Found proper velocity and more.<br>
 
 Say hi!<br>
